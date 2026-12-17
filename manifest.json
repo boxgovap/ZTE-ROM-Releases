@@ -33,13 +33,13 @@
       "open_telnet_configs": {
         "5RAU": {
           "filename": "config_HV3601P_V9.3(5rau)_open-telnet.bin",
-          "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/config_HV3601P_V9.3(5rau)_open-telnet.bin",
+          "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/config_HV3601P_V9.3.5rau._open-telnet.bin",
           "size": 16192,
           "sha256": "646c172a3ff4eb45dff1d2b992198feb9c80dc7e316d7a506ca272949e017d17"
         },
         "4RAU": {
           "filename": "config_HV3601P_V9.2(4rau)_open-telnet.bin",
-          "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/config_HV3601P_V9.2(4rau)_open-telnet.bin",
+          "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/config_HV3601P_V9.2.4rau._open-telnet.bin",
           "size": 16616,
           "sha256": "266c6a8aa5c5326068171582410c1828f709de4c659e7e62d9410e8eed44de6c"
         }
