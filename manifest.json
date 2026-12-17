@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "devices": {
+    "HV3601P": {
+      "variants": [
+        {
+          "id": "FPT",
+          "name": "HV3601P FPT P3",
+          "post_flash_note": "Up ROM FPT xong! Cho 2-3 phut reboot.",
+          "files": {
+            "firmware": {
+              "filename": "FW_H3601P_FPT_P3.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/FW_H3601P_FPT_P3.bin",
+              "size": 22152212,
+              "sha256": "4947a799dd24e75add643a65c2160180fbc48582b0cc1be16763d94daa2a1fd5"
+            }
+          }
+        },
+        {
+          "id": "BR",
+          "name": "HV3601P Brazil P3",
+          "post_flash_note": "Up ROM Brazil xong! Cho 2-3 phut reboot.",
+          "files": {
+            "firmware": {
+              "filename": "FW_H3601P_Brazil_P3.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/FW_H3601P_Brazil_P3.bin",
+              "size": 18350612,
+              "sha256": "77917be446df1faa4dacc6ce64f7e6776da0f98faaf340c975915b29594d7412"
+            }
+          }
+        }
+      ],
+      "open_telnet_configs": {
+        "5RAU": {
+          "filename": "config_HV3601P_V9.3(5rau)_open-telnet.bin",
+          "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/config_HV3601P_V9.3(5rau)_open-telnet.bin",
+          "size": 16192,
+          "sha256": "646c172a3ff4eb45dff1d2b992198feb9c80dc7e316d7a506ca272949e017d17"
+        },
+        "4RAU": {
+          "filename": "config_HV3601P_V9.2(4rau)_open-telnet.bin",
+          "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/config_HV3601P_V9.2(4rau)_open-telnet.bin",
+          "size": 16616,
+          "sha256": "266c6a8aa5c5326068171582410c1828f709de4c659e7e62d9410e8eed44de6c"
+        }
+      }
+    },
+    "H196A": {
+      "variants": [
+        {
+          "id": "FPT",
+          "name": "H196A FPT",
+          "files": {
+            "firmware": {
+              "filename": "h196a_fpt.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/h196a_fpt.bin",
+              "size": 19792404,
+              "sha256": "a75b7f973c65775b572b3224b3eccfef8c78f6d9ffe1140fbab2ae09473fb9e5"
+            }
+          }
+        },
+        {
+          "id": "BR",
+          "name": "H196A Brazil",
+          "files": {
+            "firmware": {
+              "filename": "h196a_brazil.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/h196a_brazil.bin",
+              "size": 19268116,
+              "sha256": "65184b9f71d6e93b7db9bdaad77a41f27800761768208c3feca773059f7f8bab"
+            }
+          }
+        },
+        {
+          "id": "C13",
+          "name": "H196A C13",
+          "files": {
+            "firmware": {
+              "filename": "h196a_c13.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/h196a_c13.bin",
+              "size": 17957652,
+              "sha256": "cf6ffd7cf4341cf451c23b298c17dc627a2ded49a3fad9c47a6df7bcb15b2006"
+            }
+          }
+        }
+      ]
+    },
+    "F6601P": {
+      "variants": [
+        {
+          "id": "FPT",
+          "name": "F6601P -> FPT (ho tro F6201B)",
+          "files": {
+            "mtd1": {
+              "filename": "mtd1_F6601P_FPT.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd1_F6601P_FPT.bin",
+              "size": 2097152,
+              "sha256": "2f429d5c44bcfae71ae63dc5eed76b2544e954135958dcd39f8ae25b217345e0"
+            },
+            "mtd7": {
+              "filename": "mtd7_F6601P_FPT.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd7_F6601P_FPT.bin",
+              "size": 33554432,
+              "sha256": "9dd0debe756659961008f8e1f4665ba206adab9e51f0b455955f221194b6288a"
+            }
+          }
+        },
+        {
+          "id": "VT",
+          "name": "F6601P -> Viettel",
+          "files": {
+            "mtd1": {
+              "filename": "mtd1_F6601P_VT.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd1_F6601P_VT.bin",
+              "size": 2097152,
+              "sha256": "abcf3a1fdc3efa806c4826ecf319941277c87863cc59acd7829732b74d169829"
+            },
+            "mtd7": {
+              "filename": "mtd7_F6601P_VT.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd7_F6601P_VT.bin",
+              "size": 33554432,
+              "sha256": "32f9c69f48b1d8e029b456c645fb97b2b02073aba3db9ada374bf45388985d44"
+            }
+          }
+        }
+      ]
+    },
+    "F6600P": {
+      "variants": [
+        {
+          "id": "FPT",
+          "name": "F6600P -> FPT",
+          "files": {
+            "mtd1": {
+              "filename": "mtd1_F6600P_FPT.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd1_F6600P_FPT.bin",
+              "size": 2097152,
+              "sha256": "2f429d5c44bcfae71ae63dc5eed76b2544e954135958dcd39f8ae25b217345e0"
+            },
+            "mtd7": {
+              "filename": "mtd7_F6600P_FPT.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd7_F6600P_FPT.bin",
+              "size": 33554432,
+              "sha256": "9dd0debe756659961008f8e1f4665ba206adab9e51f0b455955f221194b6288a"
+            }
+          }
+        },
+        {
+          "id": "BR",
+          "name": "F6600P -> Brazil",
+          "files": {
+            "mtd1": {
+              "filename": "mtd1_F6600P_BR.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd1_F6600P_BR.bin",
+              "size": 2097152,
+              "sha256": "f81a292e10a7069c1826cc635e467f06ae13cdf2de809065ca7aa3b280ce8e3a"
+            },
+            "mtd7": {
+              "filename": "mtd7_F6600P_BR.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd7_F6600P_BR.bin",
+              "size": 33554432,
+              "sha256": "87a7179672e62366f16ec42ea9f2f5b997818f62419672e2ce3d874302579bf7"
+            }
+          }
+        },
+        {
+          "id": "VT",
+          "name": "F6600P -> Viettel",
+          "files": {
+            "mtd1": {
+              "filename": "mtd1_f6600p_vt.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd1_f6600p_vt.bin",
+              "size": 2097152,
+              "sha256": "abcf3a1fdc3efa806c4826ecf319941277c87863cc59acd7829732b74d169829"
+            },
+            "mtd7": {
+              "filename": "mtd7_f6600p_vt.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd7_f6600p_vt.bin",
+              "size": 33554432,
+              "sha256": "32f9c69f48b1d8e029b456c645fb97b2b02073aba3db9ada374bf45388985d44"
+            }
+          }
+        },
+        {
+          "id": "VNPT",
+          "name": "F6600P -> VNPT",
+          "files": {
+            "mtd1": {
+              "filename": "mtd1__f6600p_vnpt.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd1__f6600p_vnpt.bin",
+              "size": 2097152,
+              "sha256": "5dfd904632f17458e47b89daa3f23ab39fbf4ace975d7c04b79f52840d25a19b"
+            },
+            "mtd7": {
+              "filename": "mtd7__f6600p_vnpt.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.0/mtd7__f6600p_vnpt.bin",
+              "size": 33554432,
+              "sha256": "8eeb35151964566223ebc808201c0150a016e71a9cfed069a4f58bb9c6fc98e8"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
