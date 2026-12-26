@@ -88,6 +88,21 @@
     "F6601P": {
       "variants": [
         {
+          "id": "WORKMODE_V3",
+          "name": "F6601P -> F6201B WorkMode v3 (V9.3.10P7N6)",
+          "flash_method": "fw_flashing",
+          "post_flash_note": "Up ROM WorkMode v3 xong! Wi-Fi mac dinh: F6201B / F6201B_5G (mo). Web UI: http://192.168.1.1/",
+          "files": {
+            "upgrade": {
+              "filename": "upgrade_F6601P_WorkMode_V9.3.10P7N6.bin",
+              "url": "https://github.com/boxgovap/ZTE-ROM-Releases/releases/download/v1.1/upgrade_F6601P_WorkMode_V9.3.10P7N6.bin",
+              "size": 27502672,
+              "sha256": "532b45e03b3be0ee3b052faba2bf2d8c9b6206ca78683c29fecb8cbbdd331b4e",
+              "md5": "1147b3b0e465ced00a4c43c7076d7a48"
+            }
+          }
+        },
+        {
           "id": "FPT",
           "name": "F6601P -> FPT (ho tro F6201B)",
           "files": {
